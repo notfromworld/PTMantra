@@ -91,7 +91,7 @@ scores = Coupling(models).score([(sequence, "acetylation", 4, "phosphorylation",
 
 ## Study data and reproducibility
 
-The companion Zenodo archive ([doi:10.5281/zenodo.24685181](https://doi.org/10.5281/zenodo.24685181)) contains the benchmark dataset snapshots, curated cohorts with split assignments, held-out predictions and the standalone inference bundle. Use those split assignments and the matching frozen checkpoint fold to reproduce held-out site scores. The curated archive also contains the DeepPCT partitions and protein-grouped development folds.
+The companion Zenodo archive ([doi:10.5281/zenodo.24685181](https://doi.org/10.5281/zenodo.24685181)) contains the benchmark dataset snapshots, curated cohorts with split assignments, and held-out predictions. Use those split assignments and the matching frozen checkpoint fold to reproduce held-out site scores. The curated archive also contains the DeepPCT partitions and protein-grouped development folds.
 
 ## Reproducing saved predictions
 
