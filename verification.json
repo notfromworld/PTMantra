@@ -1,0 +1,37 @@
+{
+  "coupling_all_calls_match": true,
+  "coupling_cached_max_abs_probability_error": 0.0,
+  "coupling_fresh_max_abs_probability_error": 7.890926273512733e-09,
+  "coupling_pairs_checked": 447,
+  "device": "cuda",
+  "held_out_sites_checked": 367,
+  "released_ensembles_checked": 170,
+  "site_max_abs_probability_error_by_predictor": {
+    "acetylation": 0.0002040440837542401,
+    "arg_methylation": 0.0005066792170206336,
+    "citrullination": 0.00021916773403063416,
+    "crotonylation": 0.00014189879099524294,
+    "gamma_carboxyglutamic_acid": 3.812710444128786e-05,
+    "glutarylation": 0.0006768107414245605,
+    "glutathionylation": 0.0020335217316944654,
+    "hydroxylation": 2.1219253540039062e-05,
+    "lys_methylation": 0.00017911195755004883,
+    "malonylation": 0.0002972632646560669,
+    "n_linked_glycosylation": 6.0041745503669475e-05,
+    "o_glcnac": 0.00034566037356853485,
+    "o_linked_glycosylation": 0.0003213658928871155,
+    "phosphorylation": 0.000484044353167179,
+    "phosphotyrosine": 0.00015557060639062592,
+    "s_nitrosylation": 0.0006613566850622449,
+    "succinylation": 0.00010832150777173588,
+    "sulfhydration": 0.0016376140666325978,
+    "sumoylation": 0.0005622711760224774,
+    "ubiquitination": 0.00019460171461105347
+  },
+  "site_predictors": 20,
+  "original_cuda_precision_and_batch_replay": {
+    "predictor": "glutathionylation",
+    "held_out_sites": 7710,
+    "max_abs_probability_error": 1.1102230246251565e-16
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "coverage": [
+    "acetylation",
+    "arg_methylation",
+    "lys_methylation",
+    "phosphorylation",
+    "sumoylation",
+    "ubiquitination"
+  ],
+  "development": {
+    "accuracy": 0.9750650990294326,
+    "ap": 0.165396599493798,
+    "auroc": 0.8311777663012435,
+    "f1": 0.26851851851851855,
+    "fn": 147,
+    "fp": 169,
+    "mcc": 0.2562124088141813,
+    "pr_auc_trapezoid": 0.1630931441983742,
+    "precision": 0.2555066079295154,
+    "recall": 0.28292682926829266,
+    "specificity": 0.9864452999679179,
+    "tn": 12299,
+    "tp": 58
+  },
+  "encoder_fold": 1,
+  "model": "Manuscript group-specific-penalty model",
+  "public_task": "Benchmark-trained crosstalk ranking from sequence and two specified endpoints",
+  "selection_context": "Retrospective benchmark comparison on the released DeepPCT test partition",
+  "test": {
+    "accuracy": 0.9552572706935123,
+    "ap": 0.2067271277172818,
+    "auroc": 0.8415690866510539,
+    "f1": 0.23076923076923078,
+    "fn": 17,
+    "fp": 3,
+    "mcc": 0.2568572382507778,
+    "pr_auc_trapezoid": 0.1870028779435256,
+    "precision": 0.5,
+    "recall": 0.15,
+    "specificity": 0.9929742388758782,
+    "tn": 424,
+    "tp": 3
+  },
+  "threshold": 0.15053334008442334
+}

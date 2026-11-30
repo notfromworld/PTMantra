@@ -1,0 +1,4 @@
+id	ptm1	position1	ptm2	position2
+example_a	acetylation	4	phosphorylation	5
+example_a	phosphorylation	5	acetylation	4
+example_b	acetylation	4	o_glcnac	8

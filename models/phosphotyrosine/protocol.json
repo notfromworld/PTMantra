@@ -1,0 +1,27 @@
+{
+  "aggregation": "arithmetic mean of probabilities within each fold",
+  "batch_size": 128,
+  "criterion": "validation MCC, then AP, then ROC AUC",
+  "files": [
+    "test.csv",
+    "train.csv",
+    "validated_proteins.fasta",
+    "validation.csv"
+  ],
+  "initialization": "fresh weights",
+  "learning_rate": 0.001,
+  "max_epochs": 60,
+  "patience": 10,
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "sites": {
+    "test": 87916,
+    "train": 264360,
+    "validation": 87916
+  },
+  "split": "One fixed CD-HIT-40 cluster-disjoint split",
+  "weight_decay": 0.0001
+}

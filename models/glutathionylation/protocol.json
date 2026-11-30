@@ -1,0 +1,19 @@
+{
+  "aggregation": "arithmetic mean of probabilities within each fold",
+  "batch_size": 128,
+  "cleaned_sites": 7710,
+  "criterion": "validation MCC, then AP, then ROC AUC",
+  "initialization": "fresh weights",
+  "learning_rate": 0.001,
+  "max_epochs": 60,
+  "patience": 10,
+  "ptm": "glutathionylation",
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "sequence_input": "verified local FASTA; full protein context",
+  "split": "DeepPTMPred released outer folds",
+  "weight_decay": 0.0001
+}

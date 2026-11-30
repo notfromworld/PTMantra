@@ -1,0 +1,2585 @@
+{
+  "checkpoint_count": 519,
+  "default_site_threshold": 0.5,
+  "predictors": {
+    "acetylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "acetylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "acetylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "acetylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "acetylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "acetylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "acetylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "acetylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "acetylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "acetylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "acetylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "acetylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "acetylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Acetylation",
+      "residues": "K"
+    },
+    "arg_methylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "arg_methylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "arg_methylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "arg_methylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "arg_methylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "arg_methylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "arg_methylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "arg_methylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "arg_methylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "arg_methylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "arg_methylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "arg_methylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "arg_methylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Arginine methylation",
+      "residues": "R"
+    },
+    "citrullination": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "citrullination/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "citrullination/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "citrullination/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "citrullination/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "citrullination/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "citrullination/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "citrullination/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "citrullination/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "citrullination/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "citrullination/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "citrullination/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "citrullination/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Citrullination",
+      "residues": "R"
+    },
+    "crotonylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "crotonylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "crotonylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "crotonylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "crotonylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "crotonylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "crotonylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "crotonylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "crotonylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "crotonylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "crotonylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "crotonylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "crotonylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Crotonylation",
+      "residues": "K"
+    },
+    "gamma_carboxyglutamic_acid": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "gamma_carboxyglutamic_acid/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Gamma-carboxylation",
+      "residues": "E"
+    },
+    "glutarylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "glutarylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "glutarylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "glutarylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "glutarylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "glutarylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "glutarylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "glutarylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "glutarylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "glutarylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "glutarylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutarylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutarylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Glutarylation",
+      "residues": "K"
+    },
+    "glutathionylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "glutathionylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "glutathionylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "glutathionylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "glutathionylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "glutathionylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "glutathionylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "glutathionylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "glutathionylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "glutathionylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "glutathionylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "glutathionylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "glutathionylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "S-glutathionylation",
+      "residues": "C"
+    },
+    "hydroxylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "hydroxylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "hydroxylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "hydroxylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "hydroxylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "hydroxylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "hydroxylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "hydroxylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "hydroxylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "hydroxylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "hydroxylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "hydroxylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "hydroxylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Hydroxylation",
+      "residues": "P"
+    },
+    "lys_methylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "lys_methylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "lys_methylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "lys_methylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "lys_methylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "lys_methylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "lys_methylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "lys_methylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "lys_methylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "lys_methylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "lys_methylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "lys_methylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "lys_methylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Lysine methylation",
+      "residues": "K"
+    },
+    "malonylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "malonylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "malonylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "malonylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "malonylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "malonylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "malonylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "malonylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "malonylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "malonylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "malonylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "malonylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "malonylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Malonylation",
+      "residues": "K"
+    },
+    "n_linked_glycosylation": {
+      "cohort": "UniProt and observed PDB-chain sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "n_linked_glycosylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "n_linked_glycosylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "n_linked_glycosylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "n_linked_glycosylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "n_linked_glycosylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "n_linked_glycosylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "n_linked_glycosylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "n_linked_glycosylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "n_linked_glycosylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "n_linked_glycosylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "n_linked_glycosylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "n_linked_glycosylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "N-linked glycosylation",
+      "residues": "N"
+    },
+    "o_glcnac": {
+      "evaluation": "fixed CD-HIT 40% cluster-separated split",
+      "folds": {
+        "1": [
+          {
+            "file": "o_glcnac/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_glcnac/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_glcnac/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "O-GlcNAcylation",
+      "residues": "STY"
+    },
+    "o_linked_glycosylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "o_linked_glycosylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "o_linked_glycosylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "o_linked_glycosylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "o_linked_glycosylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "o_linked_glycosylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "o_linked_glycosylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "o_linked_glycosylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "o_linked_glycosylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "o_linked_glycosylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "o_linked_glycosylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "o_linked_glycosylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "o_linked_glycosylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "O-linked glycosylation",
+      "residues": "ST"
+    },
+    "phosphorylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "phosphorylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "phosphorylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "phosphorylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "phosphorylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "phosphorylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "phosphorylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "phosphorylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "phosphorylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "phosphorylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "phosphorylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphorylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphorylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Phosphorylation (serine/threonine)",
+      "residues": "ST"
+    },
+    "phosphotyrosine": {
+      "evaluation": "fixed CD-HIT 40% cluster-separated split",
+      "folds": {
+        "1": [
+          {
+            "file": "phosphotyrosine/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "phosphotyrosine/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "phosphotyrosine/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Phosphotyrosine",
+      "residues": "Y"
+    },
+    "s_nitrosylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "s_nitrosylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "s_nitrosylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "s_nitrosylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "s_nitrosylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "s_nitrosylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "s_nitrosylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "s_nitrosylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "s_nitrosylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "s_nitrosylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "s_nitrosylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "s_nitrosylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "s_nitrosylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "S-nitrosylation",
+      "residues": "C"
+    },
+    "succinylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "succinylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "succinylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "succinylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "succinylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "succinylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "succinylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "succinylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "succinylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "succinylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "succinylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "succinylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "succinylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Succinylation",
+      "residues": "K"
+    },
+    "sulfhydration": {
+      "evaluation": "fixed protein-disjoint split",
+      "folds": {
+        "1": [
+          {
+            "file": "sulfhydration/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sulfhydration/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sulfhydration/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "S-sulfhydration",
+      "residues": "C"
+    },
+    "sumoylation": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "sumoylation/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "sumoylation/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "sumoylation/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "sumoylation/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "sumoylation/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "sumoylation/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "sumoylation/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "sumoylation/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "sumoylation/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "sumoylation/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "sumoylation/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "sumoylation/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "SUMOylation",
+      "residues": "K"
+    },
+    "ubiquitination": {
+      "cohort": "validated UniProt sequences",
+      "evaluation": "released outer folds",
+      "folds": {
+        "1": [
+          {
+            "file": "ubiquitination/fold_01/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_01/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_01/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "2": [
+          {
+            "file": "ubiquitination/fold_02/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_02/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_02/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "3": [
+          {
+            "file": "ubiquitination/fold_03/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_03/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_03/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "4": [
+          {
+            "file": "ubiquitination/fold_04/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_04/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_04/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "5": [
+          {
+            "file": "ubiquitination/fold_05/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_05/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_05/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "6": [
+          {
+            "file": "ubiquitination/fold_06/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_06/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_06/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "7": [
+          {
+            "file": "ubiquitination/fold_07/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_07/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_07/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "8": [
+          {
+            "file": "ubiquitination/fold_08/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_08/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_08/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "9": [
+          {
+            "file": "ubiquitination/fold_09/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_09/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_09/seed_45.pt",
+            "seed": 45
+          }
+        ],
+        "10": [
+          {
+            "file": "ubiquitination/fold_10/seed_43.pt",
+            "seed": 43
+          },
+          {
+            "file": "ubiquitination/fold_10/seed_44.pt",
+            "seed": 44
+          },
+          {
+            "file": "ubiquitination/fold_10/seed_45.pt",
+            "seed": 45
+          }
+        ]
+      },
+      "name": "Ubiquitination",
+      "residues": "K"
+    }
+  }
+}
