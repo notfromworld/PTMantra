@@ -65,10 +65,20 @@ This repository ships with the complete installable package, CLI, Python API, **
 ## How PTMantra Works
 
 <div align="center">
-  <img src="assets/ptmantra-demo.gif" alt="Animated workflow showing PTMantra Elastic Halo site prediction and PTMantra-Coupling intra-protein crosstalk scoring" width="100%"/>
+  <img src="assets/ptmantra-demo.gif" alt="Animated workflow showing PTMantra adaptive halo site prediction and PTMantra-Coupling intra-protein crosstalk scoring" width="100%"/>
   <br/>
   <sub>
-    <b>Animated overview:</b> (1) <b>PTMantra</b> partitions each protein around a candidate site into a ±30 local window and flanking 15-residue distal cores with 6-residue halos, applies Elastic Halo Convolution with continuous fractional interpolation, and runs far-to-near masked GRU scans to score PTM likelihood. (2) <b>PTMantra-Coupling</b> transfers frozen site representations into a symmetric bilinear interaction layer to score intra-protein PTM crosstalk.
+    <b>Site prediction &amp; crosstalk:</b> <b>PTMantra</b> learns adaptive local and distal biochemical sequence context via Elastic Halo sampling to score candidate PTM sites, and <b>PTMantra-Coupling</b> transfers frozen site representations to score intra-protein PTM crosstalk.
+  </sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/ptm-chemistry.gif" alt="Animated chemical side-chain transformations from native Lysine, Serine, and Cysteine to acetylated, phosphorylated, and S-sulfhydrated PTM states" width="100%"/>
+  <br/>
+  <sub>
+    <b>Native-to-PTM side-chain chemistry:</b> Representative covalent transformations predicted by PTMantra — Lysine acetylation (<code>–NH₃⁺ → –NH–COCH₃</code>), Serine phosphorylation (<code>–OH → –O–PO₃²⁻</code>), and Cysteine S-sulfhydration (<code>–SH → –S–SH</code>).
   </sub>
 </div>
 
@@ -324,7 +334,7 @@ The companion Zenodo dataset archive ([doi:10.5281/zenodo.24685181](https://doi.
 
 ```text
 PTMantra/
-├── assets/                     # Animated hero banner, workflow GIF, architecture diagram
+├── assets/                     # Monochrome Liquid Glass hero, workflow & PTM chemistry animations
 ├── examples/                   # Sample FASTA, site-batch TSV, and pair-batch TSV inputs
 ├── models/                     # 20 site predictors (519 checkpoints), coupling.npz & protocols
 ├── src/ptmantra/               # Installable Python package & CLI implementation

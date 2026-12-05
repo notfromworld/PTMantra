@@ -194,17 +194,17 @@
 
       <!-- Liquid Glass Stat Capsules -->
       <g transform="translate(0, 192)">
-        <rect x="0" y="0" width="126" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
-        <text x="63" y="21" text-anchor="middle" fill="#f4f4f5" font-size="11.5" class="sf-mono">20 Predictors</text>
+        <rect x="0" y="0" width="128" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
+        <text x="64" y="21" text-anchor="middle" fill="#f4f4f5" font-size="11.5" class="sf-mono">20 Predictors</text>
 
-        <rect x="138" y="0" width="144" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
-        <text x="210" y="21" text-anchor="middle" fill="#e4e4e7" font-size="11.5" class="sf-mono">519 Checkpoints</text>
+        <rect x="140" y="0" width="144" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
+        <text x="212" y="21" text-anchor="middle" fill="#e4e4e7" font-size="11.5" class="sf-mono">Site &amp; Crosstalk</text>
 
-        <rect x="294" y="0" width="118" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
-        <text x="353" y="21" text-anchor="middle" fill="#e4e4e7" font-size="11.5" class="sf-mono">314K Params</text>
+        <rect x="296" y="0" width="132" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
+        <text x="362" y="21" text-anchor="middle" fill="#e4e4e7" font-size="11.5" class="sf-mono">Sequence Only</text>
 
-        <rect x="424" y="0" width="118" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
-        <text x="483" y="21" text-anchor="middle" fill="#a1a1aa" font-size="11.5" class="sf-mono">Zero PLM/3D</text>
+        <rect x="440" y="0" width="110" height="34" rx="17" fill="url(#pillGlass)" stroke="url(#glassRim)" stroke-width="1"/>
+        <text x="495" y="21" text-anchor="middle" fill="#a1a1aa" font-size="11.5" class="sf-mono">Offline CLI</text>
       </g>
     </g>
 
@@ -217,12 +217,11 @@
       <line x1="28" y1="1.2" x2="488" y2="1.2" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
 
       <!-- Centered Dynamic Island Pill inside Glass Card -->
-      <g transform="translate(132, 18)">
+      <g transform="translate(148, 18)">
         <g class="island-morph">
-          <rect x="0" y="0" width="252" height="30" rx="15" fill="url(#islandBg)" stroke="url(#islandRim)" stroke-width="1"/>
-          <circle cx="17" cy="15" r="3.5" fill="#ffffff" class="live-dot"/>
-          <text x="30" y="19" fill="#f4f4f5" font-size="11" class="sf-mono">PTM SITE ↔ CROSSTALK</text>
-          <text x="236" y="19" text-anchor="end" fill="#a1a1aa" font-size="10.5" class="sf-mono">xᵢᵀWxⱼ</text>
+          <rect x="0" y="0" width="220" height="30" rx="15" fill="url(#islandBg)" stroke="url(#islandRim)" stroke-width="1"/>
+          <circle cx="18" cy="15" r="3.5" fill="#ffffff" class="live-dot"/>
+          <text x="118" y="19" text-anchor="middle" fill="#f4f4f5" font-size="11" class="sf-mono">PTM SITE ↔ CROSSTALK</text>
         </g>
       </g>
 
@@ -258,10 +257,10 @@
 
       <!-- Frosted Window Brackets -->
       <rect x="60" y="152" width="124" height="48" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.1" stroke-dasharray="4 4"/>
-      <text x="122" y="216" text-anchor="middle" fill="#a1a1aa" font-size="10" class="sf-mono">Distal Core + Halo</text>
+      <text x="122" y="216" text-anchor="middle" fill="#a1a1aa" font-size="10" class="sf-mono">Distal Context</text>
 
       <rect x="332" y="152" width="124" height="48" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1.2"/>
-      <text x="394" y="216" text-anchor="middle" fill="#e4e4e7" font-size="10" class="sf-mono">Local Window (±30)</text>
+      <text x="394" y="216" text-anchor="middle" fill="#e4e4e7" font-size="10" class="sf-mono">Local Context</text>
 
       <!-- Protein Sequence Backbone -->
       <line x1="28" y1="176" x2="488" y2="176" stroke="#ffffff" stroke-opacity="0.20" stroke-width="2.5" stroke-linecap="round"/>
