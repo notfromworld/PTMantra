@@ -4,11 +4,11 @@
 
 <br/><br/>
 
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![PyTorch 2.6+](https://img.shields.io/badge/PyTorch-2.6%2B-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-0d7377?style=for-the-badge)](LICENSE)
-[![Zenodo Datasets](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24685181-1682D4?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24685181)
-[![PTM Predictors](https://img.shields.io/badge/PTM_Models-20_(519_Checkpoints)-0f766e?style=for-the-badge)](#supported-ptm-predictors)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-0a0a0c?style=for-the-badge&logo=python&logoColor=white&labelColor=18181b)](https://www.python.org/)
+[![PyTorch 2.6+](https://img.shields.io/badge/PyTorch-2.6%2B-0a0a0c?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=18181b)](https://pytorch.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0a0a0c?style=for-the-badge&labelColor=18181b)](LICENSE)
+[![Zenodo Datasets](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24685181-0a0a0c?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=18181b)](https://doi.org/10.5281/zenodo.24685181)
+[![PTM Predictors](https://img.shields.io/badge/PTM_Models-20_(519_Checkpoints)-0a0a0c?style=for-the-badge&labelColor=18181b)](#supported-ptm-predictors)
 
 <p>
   <strong>Adaptive Sequence Context Is Almost All You Need for Accurate Prediction of Protein Post-Translational Modifications and Their Crosstalk</strong>
@@ -75,7 +75,7 @@ This repository ships with the complete installable package, CLI, Python API, **
 <br/>
 
 <details>
-<summary><b>📐 View Full Manuscript Architecture Diagram (Figure 1)</b></summary>
+<summary><b>View Full Manuscript Architecture Diagram (Figure 1)</b></summary>
 <br/>
 <div align="center">
   <img src="assets/architecture.png" alt="PTMantra full architecture diagram" width="98%"/>
@@ -181,26 +181,26 @@ All **20 predictors** (519 checkpoints total = 3 seeds × 173 released ensembles
 
 | Predictor ID | PTM Category | Eligible Residues | Folds | Split Protocol | Coupling Native |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| `acetylation` | Acetylation | `K` | 1–10 | DeepPTMPred 10-fold | ✅ |
-| `arg_methylation` | Arginine methylation | `R` | 1–10 | DeepPTMPred 10-fold | ✅ |
+| `acetylation` | Acetylation | `K` | 1–10 | DeepPTMPred 10-fold | ● |
+| `arg_methylation` | Arginine methylation | `R` | 1–10 | DeepPTMPred 10-fold | ● |
 | `citrullination` | Citrullination | `R` | 1–10 | DeepPTMPred 10-fold | — |
 | `crotonylation` | Crotonylation | `K` | 1–10 | DeepPTMPred 10-fold | — |
 | `gamma_carboxyglutamic_acid` | Gamma-carboxylation | `E` | 1–10 | DeepPTMPred 10-fold | — |
 | `glutarylation` | Glutarylation | `K` | 1–10 | DeepPTMPred 10-fold | — |
 | `glutathionylation` | S-glutathionylation | `C` | 1–10 | DeepPTMPred 10-fold | — |
 | `hydroxylation` | Hydroxylation | `P` | 1–10 | DeepPTMPred 10-fold | — |
-| `lys_methylation` | Lysine methylation | `K` | 1–10 | DeepPTMPred 10-fold | ✅ |
+| `lys_methylation` | Lysine methylation | `K` | 1–10 | DeepPTMPred 10-fold | ● |
 | `malonylation` | Malonylation | `K` | 1–10 | DeepPTMPred 10-fold | — |
 | `n_linked_glycosylation` | N-linked glycosylation | `N` | 1–10 | DeepPTMPred 10-fold (UniProt + PDB chains) | — |
 | `o_glcnac` | O-GlcNAcylation | `S, T, Y` | 1 | Fixed CD-HIT 40% cluster split | — |
 | `o_linked_glycosylation` | O-linked glycosylation | `S, T` | 1–10 | DeepPTMPred 10-fold | — |
-| `phosphorylation` | Phosphorylation (Ser/Thr) | `S, T` | 1–10 | DeepPTMPred 10-fold | ✅ |
+| `phosphorylation` | Phosphorylation (Ser/Thr) | `S, T` | 1–10 | DeepPTMPred 10-fold | ● |
 | `phosphotyrosine` | Phosphotyrosine | `Y` | 1 | Fixed CD-HIT 40% cluster split | — |
 | `s_nitrosylation` | S-nitrosylation | `C` | 1–10 | DeepPTMPred 10-fold | — |
 | `succinylation` | Succinylation | `K` | 1–10 | DeepPTMPred 10-fold | — |
 | `sulfhydration` | S-sulfhydration | `C` | 1 | Fixed protein-disjoint split | — |
-| `sumoylation` | SUMOylation | `K` | 1–10 | DeepPTMPred 10-fold | ✅ |
-| `ubiquitination` | Ubiquitination | `K` | 1–10 | DeepPTMPred 10-fold | ✅ |
+| `sumoylation` | SUMOylation | `K` | 1–10 | DeepPTMPred 10-fold | ● |
+| `ubiquitination` | Ubiquitination | `K` | 1–10 | DeepPTMPred 10-fold | ● |
 
 > **Tip:** New sequences default to `--fold 1`. To reproduce held-out DeepPTMPred benchmark scores, pass `--fold 1` through `--fold 10` matching each site's assigned outer fold in the Zenodo archive. Common aliases (e.g., `arginine_methylation`, `lysine_methylation`, `s_sulfhydration`, `s_glutathionylation`, `gamma_carboxylation`, `oglcnac`, `o_glcnacylation`) are automatically normalised.
 
@@ -222,7 +222,7 @@ All **20 predictors** (519 checkpoints total = 3 seeds × 173 released ensembles
 | **F1-score** | **0.722** | 0.671 | **12 / 17** |
 
 <details>
-<summary><b>📋 Per-Task Breakdown Across All 17 DeepPTMPred Tasks (Table 2)</b></summary>
+<summary><b>Per-Task Breakdown Across All 17 DeepPTMPred Tasks (Table 2)</b></summary>
 
 <br/>
 
