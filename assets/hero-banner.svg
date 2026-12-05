@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="PTMantra and PTMantra-Coupling: Adaptive Sequence Context for Protein PTM Site and Crosstalk Prediction">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07131c"/>
+      <stop offset="52%" stop-color="#0b2230"/>
+      <stop offset="100%" stop-color="#0e2c36"/>
+    </linearGradient>
+
+    <radialGradient id="tealGlow" cx="72%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0d7377" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07131c" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="amberGlow" cx="84%" cy="34%" r="28%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07131c" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <linearGradient id="crosstalkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <linearGradient id="haloGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.0"/>
+      <stop offset="25%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 500;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+    }
+
+    @keyframes pulseRing {
+      0%   { r: 17; opacity: 0.85; stroke-width: 2.2; }
+      70%  { r: 34; opacity: 0.0;  stroke-width: 0.6; }
+      100% { r: 34; opacity: 0.0;  stroke-width: 0.6; }
+    }
+    @keyframes pulseRingDelayed {
+      0%, 25% { r: 17; opacity: 0.0; }
+      26%     { r: 17; opacity: 0.85; stroke-width: 2.2; }
+      95%     { r: 34; opacity: 0.0;  stroke-width: 0.6; }
+      100%    { r: 34; opacity: 0.0; }
+    }
+    @keyframes dashFlow {
+      0%   { stroke-dashoffset: 340; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes dashFlowReverse {
+      0%   { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 340; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-4px); }
+    }
+    @keyframes haloBreath {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 0.92; }
+    }
+    @keyframes siteGlow {
+      0%, 100% { opacity: 0.75; }
+      50%      { opacity: 1.0; }
+    }
+
+    .ring-s { animation: pulseRing 3.2s cubic-bezier(0.2, 0.7, 0.3, 1) infinite; }
+    .ring-k { animation: pulseRingDelayed 3.2s cubic-bezier(0.2, 0.7, 0.3, 1) infinite; }
+    .arc-flow {
+      stroke-dasharray: 14 10;
+      animation: dashFlow 8s linear infinite;
+    }
+    .arc-flow-2 {
+      stroke-dasharray: 10 14;
+      animation: dashFlowReverse 10s linear infinite;
+    }
+    .float-a { animation: floatSlow 3.6s ease-in-out infinite; }
+    .float-b { animation: floatSlow 4.2s ease-in-out 0.8s infinite; }
+    .float-c { animation: floatSlow 3.9s ease-in-out 1.4s infinite; }
+    .halo-bar { animation: haloBreath 3.4s ease-in-out infinite; }
+    .beacon { animation: siteGlow 2.4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#gridPattern)"/>
+    <rect width="1200" height="320" fill="url(#tealGlow)"/>
+    <rect width="1200" height="320" fill="url(#amberGlow)"/>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#titleAccent)"/>
+
+    <!-- Left Content Block -->
+    <g transform="translate(54, 52)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="248" height="26" rx="13" fill="#0f2f3c" stroke="#1e5b68" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#2dd4bf" class="beacon"/>
+      <text x="27" y="17" fill="#99f6e4" font-size="11.5" class="mono">ADAPTIVE BIOCHEMICAL CONTEXT</text>
+
+      <!-- Main Title -->
+      <text x="0" y="84" fill="#f8fafc" font-size="56" class="title">PTMantra</text>
+      <text x="268" y="84" fill="url(#titleAccent)" font-size="24" class="title">&amp; PTMantra-Coupling</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="120" fill="#cbd5e1" font-size="16.5" class="sub">Accurate, interpretable prediction of protein post-translational</text>
+      <text x="0" y="143" fill="#cbd5e1" font-size="16.5" class="sub">modifications and intra-protein PTM crosstalk — from sequence alone.</text>
+
+      <!-- Metric Pills -->
+      <g transform="translate(0, 174)">
+        <rect x="0" y="0" width="136" height="32" rx="8" fill="#0c2633" stroke="#1d5f6e" stroke-width="1"/>
+        <text x="68" y="20" text-anchor="middle" fill="#5eead4" font-size="12" class="mono">20 PTM Models</text>
+
+        <rect x="148" y="0" width="152" height="32" rx="8" fill="#0c2633" stroke="#1d5f6e" stroke-width="1"/>
+        <text x="224" y="20" text-anchor="middle" fill="#7dd3fc" font-size="12" class="mono">519 Checkpoints</text>
+
+        <rect x="312" y="0" width="126" height="32" rx="8" fill="#1e2217" stroke="#855b16" stroke-width="1"/>
+        <text x="375" y="20" text-anchor="middle" fill="#fcd34d" font-size="12" class="mono">314K Params</text>
+
+        <rect x="450" y="0" width="128" height="32" rx="8" fill="#0c2633" stroke="#1d5f6e" stroke-width="1"/>
+        <text x="514" y="20" text-anchor="middle" fill="#cbd5e1" font-size="12" class="mono">Zero PLM / 3D</text>
+      </g>
+    </g>
+
+    <!-- Right Visual: Animated Protein Sequence, Elastic Halo & PTM Crosstalk -->
+    <g transform="translate(650, 26)">
+      <!-- Panel container -->
+      <rect x="0" y="0" width="504" height="268" rx="14" fill="#081a24" fill-opacity="0.78" stroke="#184354" stroke-width="1.2"/>
+
+      <!-- Panel Header -->
+      <text x="18" y="25" fill="#94a3b8" font-size="11" class="mono">SEQUENCE CONTEXT &amp; CROSSTALK SIGNALING</text>
+      <circle cx="476" cy="21" r="4" fill="#2dd4bf" class="beacon"/>
+      <circle cx="460" cy="21" r="4" fill="#f59e0b"/>
+      <circle cx="444" cy="21" r="4" fill="#38bdf8"/>
+
+      <!-- Crosstalk Primary Arc (S15 <-> K382) -->
+      <path d="M 118 166 C 165 56, 338 56, 386 166" fill="none" stroke="#1e3a4c" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 118 166 C 165 56, 338 56, 386 166" fill="none" stroke="url(#crosstalkGrad)" stroke-width="3" stroke-linecap="round" class="arc-flow" filter="url(#softGlow)"/>
+
+      <!-- Secondary distal interaction arc (C -> K) -->
+      <path d="M 252 166 C 280 112, 354 112, 386 166" fill="none" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round" class="arc-flow-2"/>
+
+      <!-- Crosstalk Callout Badge -->
+      <g class="float-a">
+        <rect x="172" y="52" width="160" height="32" rx="16" fill="#0d2b38" stroke="#2dd4bf" stroke-width="1.2"/>
+        <text x="252" y="72" text-anchor="middle" fill="#f0fdfa" font-size="11.5" class="mono">PTM Crosstalk  xᵢᵀWxⱼ</text>
+      </g>
+
+      <!-- Elastic Halo Band behind backbone -->
+      <rect x="26" y="150" width="452" height="32" rx="16" fill="url(#haloGrad)" class="halo-bar"/>
+
+      <!-- Local Window Bracket around K382 -->
+      <rect x="322" y="143" width="128" height="46" rx="10" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <text x="386" y="205" text-anchor="middle" fill="#5eead4" font-size="10.5" class="mono">Local Window (±30)</text>
+
+      <!-- Distal Core + Halo Bracket around left region -->
+      <rect x="54" y="143" width="128" height="46" rx="10" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <text x="118" y="205" text-anchor="middle" fill="#fcd34d" font-size="10.5" class="mono">Distal Core + Halo</text>
+
+      <!-- Protein Backbone Line -->
+      <line x1="28" y1="166" x2="476" y2="166" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Non-target Residue Beads -->
+      <g fill="#0f2b38" stroke="#3b6978" stroke-width="1.4">
+        <circle cx="44" cy="166" r="11"/>
+        <circle cx="80" cy="166" r="11"/>
+        <circle cx="156" cy="166" r="11"/>
+        <circle cx="192" cy="166" r="11"/>
+        <circle cx="222" cy="166" r="11"/>
+        <circle cx="286" cy="166" r="11"/>
+        <circle cx="318" cy="166" r="11"/>
+        <circle cx="350" cy="166" r="11"/>
+        <circle cx="422" cy="166" r="11"/>
+        <circle cx="458" cy="166" r="11"/>
+      </g>
+      <g fill="#94a3b8" font-size="10.5" text-anchor="middle" class="mono">
+        <text x="44" y="170">E</text>
+        <text x="80" y="170">P</text>
+        <text x="156" y="170">Q</text>
+        <text x="192" y="170">E</text>
+        <text x="222" y="170">T</text>
+        <text x="286" y="170">G</text>
+        <text x="318" y="170">S</text>
+        <text x="350" y="170">R</text>
+        <text x="422" y="170">L</text>
+        <text x="458" y="170">M</text>
+      </g>
+
+      <!-- Secondary PTM Site: C (S-sulfhydration / Redox) -->
+      <circle cx="252" cy="166" r="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+      <text x="252" y="170" text-anchor="middle" fill="#fde68a" font-size="12" class="mono">C</text>
+      <g class="float-c">
+        <rect x="225" y="114" width="54" height="20" rx="10" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+        <text x="252" y="128" text-anchor="middle" fill="#fde68a" font-size="10" class="mono">-SSH</text>
+      </g>
+
+      <!-- Target Site 1: S15 Phosphorylation -->
+      <circle cx="118" cy="166" r="17" fill="none" stroke="#38bdf8" class="ring-s"/>
+      <circle cx="118" cy="166" r="16" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2.4" filter="url(#softGlow)"/>
+      <text x="118" y="171" text-anchor="middle" fill="#e0f2fe" font-size="13.5" class="mono">S</text>
+      <g class="float-b">
+        <rect x="82" y="96" width="72" height="22" rx="11" fill="#082f49" stroke="#38bdf8" stroke-width="1.2"/>
+        <text x="118" y="111" text-anchor="middle" fill="#bae6fd" font-size="10.5" class="mono">Phos (P)</text>
+      </g>
+
+      <!-- Target Site 2: K382 Acetylation -->
+      <circle cx="386" cy="166" r="17" fill="none" stroke="#2dd4bf" class="ring-k"/>
+      <circle cx="386" cy="166" r="16" fill="#115e59" stroke="#2dd4bf" stroke-width="2.4" filter="url(#softGlow)"/>
+      <text x="386" y="171" text-anchor="middle" fill="#f0fdfa" font-size="13.5" class="mono">K</text>
+      <g class="float-b">
+        <rect x="352" y="96" width="68" height="22" rx="11" fill="#042f2e" stroke="#2dd4bf" stroke-width="1.2"/>
+        <text x="386" y="111" text-anchor="middle" fill="#99f6e4" font-size="10.5" class="mono">Ac (K)</text>
+      </g>
+
+      <!-- Legend Footer inside Visual Panel -->
+      <line x1="18" y1="228" x2="486" y2="228" stroke="#1e3a4c" stroke-width="1"/>
+      <circle cx="30" cy="248" r="4.5" fill="#2dd4bf"/>
+      <text x="41" y="252" fill="#cbd5e1" font-size="11" class="sub">Elastic Halo Site Prediction</text>
+      <circle cx="222" cy="248" r="4.5" fill="#38bdf8"/>
+      <text x="233" y="252" fill="#cbd5e1" font-size="11" class="sub">Frozen Site Transfer</text>
+      <circle cx="368" cy="248" r="4.5" fill="#f59e0b"/>
+      <text x="379" y="252" fill="#cbd5e1" font-size="11" class="sub">Symmetric Coupling</text>
+    </g>
+  </g>
+</svg>
